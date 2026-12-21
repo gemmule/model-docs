@@ -1,0 +1,2 @@
+model_id,name,source_path,export_path,owner,decision_issue,status
+M5-3-01,示例模型,models/M5-3-01/source/demo.drawio,models/M5-3-01/exports/demo.svg,你的名字,#1,草稿
